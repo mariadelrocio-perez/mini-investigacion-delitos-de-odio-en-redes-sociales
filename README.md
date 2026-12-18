@@ -7,11 +7,11 @@ En este repositorio se recoge un trabajo de investigación sobre los delitos de 
 **Hallazgos principales**
 
 >El 69,2% de los encuestados reportarían la publicación o cuenta
+>El 23,1% decide ignorar los mensajes de odio y seguir navegando
+>Las principales plataformas en las que se identifican mensajes de odio son TikTok, Instagram y X (Twitter)
 
-
-
-Visualización de datos
-
+**Visualización de datos**
+![Gráfico de resultados](grafico.png)
 
 Pie de foto: [Explicación breve de qué muestra el gráfico anterior].
 
