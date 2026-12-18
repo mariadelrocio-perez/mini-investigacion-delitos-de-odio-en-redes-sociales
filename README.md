@@ -11,7 +11,7 @@ En este repositorio se recoge un trabajo de investigación sobre los delitos de 
 >Las principales plataformas en las que se identifican mensajes de odio son TikTok, Instagram y X (Twitter)
 
 **Visualización de datos**
-![Gráfico de resultados](grafico.png)
+![Gráfico de resultados](Captura de pantalla (3).png)
 
 Pie de foto: [Explicación breve de qué muestra el gráfico anterior].
 
