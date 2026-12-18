@@ -6,11 +6,9 @@ En este repositorio se recoge un trabajo de investigación sobre los delitos de 
 
 **Hallazgos principales**
 
->1: [El 69,2% de los encuestados reportarían la publicación o cuenta]
+>El 69,2% de los encuestados reportarían la publicación o cuenta
 
-[Hallazgo 2]: [Breve descripción del segundo resultado importante.]
 
-[Hallazgo 3]: [Breve descripción del tercer hallazgo o conclusión destacada.]
 
 Visualización de datos
 
